@@ -1,8 +1,10 @@
 # Welcome to the Youbot-RVO wiki!
 
-### Main Contributor:
+### Main Contributors:
 Alejandro Bordallo Mico
+
 Fabio Previtali
+
 Federico Boniardi
 
 ### Description: 
