@@ -1,4 +1,23 @@
-# YouBot Setup
+# YouBot Hydro Setup
+
+From http://www.youbot-store.com/youbot-developers/software/ros/ros-hydro-wrapper-for-kuka-youbot-api
+
+First you need to install ROS Hydro as it is described in 
+http://wiki.ros.org/hydro/Installation/Ubuntu
+
+The ros-hydro-ros-base installation will be sufficient.
+
+To install the youBot API wrapper enter in a command shell
+
+    $ sudo apt-get install ros-hydro-youbot-driver-ros-interface
+    $ sudo setcap cap_net_raw+ep /opt/ros/hydro/lib/youbot_driver_ros_interface/youbot_driver_ros_interface 
+    $ sudo ldconfig /opt/ros/hydro/lib
+
+These commands are important, rerun the last two if encountering problems afterwards.
+
+Youbot oodl is now Youbot common. Same functionality is now obtained from launching youbot_ros_driver_interface youbot_driver.launch on the youbot.
+
+# YouBot Hokuyo Setup
 
 Sudo password is youbot
 
@@ -79,4 +98,3 @@ Solution is found, will be typed up later.
 * **When I start up the JoyPad application from the YouBot, the YouBot starts moving weirdly and I cannot control with the GamePad.**
 
 > The JoyPad gamepad was set to XControl rather than DirectControl (Slider button at the back of the controller). Set it to D and kill/restart the application.
-
