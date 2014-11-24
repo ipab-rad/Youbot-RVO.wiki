@@ -15,7 +15,7 @@ To install the youBot API wrapper enter in a command shell
 
 These commands are important, rerun the last two if encountering problems afterwards.
 
-Youbot oodl is now Youbot common. Same functionality is now obtained from launching youbot_ros_driver_interface youbot_driver.launch on the youbot.
+Youbot oodl is now Youbot common. Same functionality is now obtained from launching youbot_driver_ros_interface youbot_driver.launch on the youbot.
 
 # YouBot Hokuyo Setup
 
