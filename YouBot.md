@@ -60,7 +60,7 @@ If XX is --: the laser is not configured properly and you need to:
 $ sudo chmod a+rw /dev/ttyACM0
 
 
-# YOUBOT MAP
+# YouBot Map
 
  Install ros mapserver (if not groovy navigation)
 
