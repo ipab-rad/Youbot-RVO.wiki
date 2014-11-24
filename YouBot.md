@@ -17,6 +17,12 @@ These commands are important, rerun the last two if encountering problems afterw
 
 Youbot oodl is now Youbot common. Same functionality is now obtained from launching youbot_driver_ros_interface youbot_driver.launch on the youbot.
 
+# Multiple YouBot ros node/topic name setup
+
+To avoid conflicting names when publishing topics from different youbots, the youbot_oodl or youbot_driver launch files need to be edited, and the name of the youbot (e.g. youbot_1) written before all topic titles. (e.g. <param name="youbot_2/youBotHasBase" ...)
+
+Also needs to be added: <node ns="youbot_2" name="youbot_driver" ...
+
 # YouBot Hokuyo Setup
 
 Sudo password is youbot
