@@ -67,7 +67,7 @@ If XX is --: the laser is not configured properly and you need to:
 
 $ sudo chmod a+rw /dev/ttyACM0
 
-
+http://www.youbot-store.com/wiki/index.php?title=Use_the_Hokuyo_Laser_Range_Finder&hmswSSOID=7477aa5fa6edda214b178abc77280f78dbd46b5d
 # YouBot Map
 
  Install ros mapserver (if not groovy navigation)
