@@ -1,3 +1,7 @@
+# External Robocup-at-work wiki pages, with LOTS of relevant information
+
+https://github.com/oscar-lima/wikis
+
 # YouBot Groovy Setup
 
 Sudo password is youbot
