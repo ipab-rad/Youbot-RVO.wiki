@@ -2,6 +2,10 @@
 
 https://github.com/oscar-lima/wikis
 
+# Outdated (ROS Fuerte) Youbot ROS packages
+
+https://github.com/youbot/youbot-ros-pkg
+
 # YouBot Groovy Setup
 
 Sudo password is youbot
