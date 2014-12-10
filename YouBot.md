@@ -61,7 +61,9 @@ Youbot oodl is now Youbot common. Same functionality is now obtained from launch
 First, clone the repository https://github.com/youbot/youbot_applications in the youbot hydro worskpace.
 
 In order for the youbot_oodl files (now contained in youbot_driver) to be found correctly, edit the CMakeLists.txt file of the application you want to make (e.g. hello_world_demo). Add
+
 `SET(OODL_YOUBOT_INCLUDE_DIR /opt/ros/hydro/include/youbot_driver/)`
+
 When setting the path variables for compilation. Edit the path if the youbot_driver was installed on a different path (Unwise).
 
 # Multiple YouBot ros node/topic name setup
