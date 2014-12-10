@@ -56,6 +56,14 @@ These commands are important, rerun the last two if encountering problems afterw
 
 Youbot oodl is now Youbot common. Same functionality is now obtained from launching youbot_driver_ros_interface youbot_driver.launch on the youbot.
 
+# Compiling Youbot applications in hydro
+
+First, clone the repository https://github.com/youbot/youbot_applications in the youbot hydro worskpace.
+
+In order for the youbot_oodl files (now contained in youbot_driver) to be found correctly, edit the CMakeLists.txt file of the application you want to make (e.g. hello_world_demo). Add
+`SET(OODL_YOUBOT_INCLUDE_DIR /opt/ros/hydro/include/youbot_driver/)`
+When setting the path variables for compilation. Edit the path if the youbot_driver was installed on a different path (Unwise).
+
 # Multiple YouBot ros node/topic name setup
 
 To avoid conflicting names when publishing topics from different youbots, the youbot_oodl or youbot_driver launch files need to be edited, and the name of the youbot (e.g. youbot_1) written before all topic titles. (e.g. <param name="youbot_2/youBotHasBase" ...)
