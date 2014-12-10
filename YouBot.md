@@ -10,7 +10,7 @@ https://github.com/mas-group
 
 https://github.com/youbot/youbot-ros-pkg
 
-# YouBot Groovy Setup
+# Youbot Groovy Setup
 
 Sudo password is youbot
 
@@ -37,7 +37,7 @@ export YOUBOT_CONFIG_FOLDER_LOCATION=/opt/ros/groovy/etc/youbot_driver/config/  
 
 - Now it can be tested with rostopic pub ... (velocities using geometry twist message)
 
-# YouBot Hydro Setup
+# Youbot Hydro Setup
 
 From http://www.youbot-store.com/youbot-developers/software/ros/ros-hydro-wrapper-for-kuka-youbot-api
 
@@ -46,7 +46,7 @@ http://wiki.ros.org/hydro/Installation/Ubuntu
 
 The ros-hydro-ros-base installation will be sufficient.
 
-To install the youBot API wrapper enter in a command shell
+To install the youbot API wrapper enter in a command shell
 
     $ sudo apt-get install ros-hydro-youbot-driver-ros-interface
     $ sudo setcap cap_net_raw+ep /opt/ros/hydro/lib/youbot_driver_ros_interface/youbot_driver_ros_interface 
