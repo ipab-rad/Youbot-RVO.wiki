@@ -58,7 +58,15 @@ Youbot oodl is now Youbot common. Same functionality is now obtained from launch
 
 # Compiling Youbot applications in hydro
 
-First, clone the repository https://github.com/youbot/youbot_applications in the youbot hydro worskpace.
+First, clone the repository https://github.com/youbot/youbot_applications in the youbot hydro worskpace. For each application, per folder:
+
+`
+mkdir build
+cd build
+cmake ..
+cd ..
+make
+`
 
 In order for the youbot_oodl files (now contained in youbot_driver) to be found correctly, edit the CMakeLists.txt file of the application you want to make (e.g. hello_world_demo). Add
 
