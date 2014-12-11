@@ -2,9 +2,10 @@
 
 https://github.com/oscar-lima/wikis
 
-# MAS-Group Robocup at work code
+# MAS-Group (Robocup At work)
 
 https://github.com/mas-group
+https://github.com/mas-group/robocup-at-work
 
 # Outdated (ROS Fuerte) Youbot ROS packages
 
