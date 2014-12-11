@@ -1,5 +1,3 @@
-# Compiling Youbot applications (Hydro)
-
 First, clone the repository https://github.com/youbot/youbot_applications in the youbot hydro worskpace. For each application (e.g. hello_world_demo):
 
     $ cd hello_world_demo
