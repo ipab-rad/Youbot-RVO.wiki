@@ -1,5 +1,3 @@
-# Youbot ROS Hydro Setup
-
 From http://www.youbot-store.com/youbot-developers/software/ros/ros-hydro-wrapper-for-kuka-youbot-api
 
 First you need to install ROS Hydro as it is described in 
