@@ -1,6 +1,4 @@
-# Youbot Groovy Setup
-
-Sudo password is youbot
+Sudo password is **youbot**
 
 - Groovy Installation ros-desktop (On-line tutorial) Ubuntu 12.04 Precise
 
