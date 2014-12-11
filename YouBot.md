@@ -13,9 +13,9 @@ https://github.com/mas-group/robocup-at-work
 
 https://github.com/youbot/youbot-ros-pkg
 
-# WIKI
+# [FAQ](https://github.com/ipab-rad/Youbot-RVO/wiki/FAQ)
 
-* [FAQ](https://github.com/ipab-rad/Youbot-RVO/wiki/FAQ)
+# WIKI
 
 * [Youbot Groovy Setup](https://github.com/ipab-rad/Youbot-RVO/wiki/Youbot-ROS-Groovy-Setup)
 
