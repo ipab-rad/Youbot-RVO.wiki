@@ -1,6 +1,6 @@
-[YouBot](http://www.youbot-store.com/)
-
 # Useful links
+
+[YouBot website](http://www.youbot-store.com/)
 
 ##### External Robocup-at-work wiki pages, with LOTS of relevant information
 
