@@ -2,10 +2,7 @@
 
 ### Main Contributors:
 Alejandro Bordallo Mico
-
 Fabio Previtali
-
-Federico Boniardi
 
 ### Description: 
 Repository containing the implementation in simulation and hardware of Reciprocal Velocity Obstacles (RVOs) and Hybrid RVOs using the YouBots.
