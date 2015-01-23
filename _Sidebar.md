@@ -9,10 +9,10 @@
 - - -
 
 **[[ROS|ROS]]**
-* **[[Groovy Setup|Youbot-ROS-Groovy-Setup]]**
-* **[[Hydro Setup|Youbot-ROS-Hydro-Setup]]**
-* **[[SLAM Mapping|Youbot-SLAM-Mapping]]**
-* **[[SLAM Navigation|Youbot-SLAM-navigation-(no-prior-map)]]**
+* [[Groovy Setup|Youbot-ROS-Groovy-Setup]]
+* [[Hydro Setup|Youbot-ROS-Hydro-Setup]]
+* [[SLAM Mapping|Youbot-SLAM-Mapping]]
+* [[SLAM Navigation|Youbot-SLAM-navigation-(no-prior-map)]]
 
 - - -
 
