@@ -1,8 +1,8 @@
 # HRVO
 
 * `Simulator.*`
-* `Agent.*
-* `Goal.*``
+* `Agent.*`
+* `Goal.*`
 * `Kdtree.*`
 * `Vector.*`
 
