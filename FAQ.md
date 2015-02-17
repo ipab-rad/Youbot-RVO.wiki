@@ -17,5 +17,5 @@ In case this does not fix the issue, attempt to change the arm ethercat connecti
 `[youbot_driver-1] process has died [pid 2975, exit code 127, cmd /opt/ros/hydro/lib/youbot_driver_ros_interface/youbot_driver_ros_interface base/joint_states:=joint_states arm_1/joint_states:=joint_states __name:=youbot_driver __log:=/home/youbot/.ros/log/d0d161a6-7e0f-11e4-9250-94de80e32a35/youbot_driver-1.log].`
 
 > The ros library directory has not been linked or put in cache. On the youbot, run:
-    $ sudo ldconfig /opt/ros/hydro/lib
+    `$ sudo ldconfig /opt/ros/hydro/lib`
 This should only have to be run once, but it may be necessary to run it before launching youbot_driver.
