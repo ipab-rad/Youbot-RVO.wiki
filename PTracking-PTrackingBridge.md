@@ -1,0 +1,5 @@
+* Git Clone PTracking and PTrackingBridge (PTracking can be on separate workspace, PTrackingBridge is required by the Youbot framework to import the PTracking message targetEstimations).
+* Follow the instructions on the respective repos for compilation/installation.
+* In ptracking/bin, ./PTaler test 30 -s kinect
+* Then, roslaunch PTrackingBridge PTrackingBridge.launch
+* Configure the cfg/yaml files appropriately so the bridge listens to the correct ip and agent on the network.
