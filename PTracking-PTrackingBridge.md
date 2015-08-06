@@ -3,3 +3,4 @@
 * In ptracking/bin, `./PTaLer test 30 -s kinect -calib ../config/Kinect/InSpace/ -agentId 1`
 * Then, `roslaunch PTrackingBridge PTrackingBridge.launch`
 * Configure the cfg/yaml files appropriately so the bridge listens to the correct ip and agent on the network.
+* config/Detector.cfg - Change min/max bounding box detection for agents
