@@ -19,3 +19,7 @@ In case this does not fix the issue, attempt to change the arm ethercat connecti
 > The ros library directory has not been linked or put in cache. On the youbot, run:
     `$ sudo ldconfig /opt/ros/hydro/lib`
 This should only have to be run once, but it may be necessary to run it before launching youbot_driver.
+
+* **I am trying to get the bumper_kilt script to work, but it says "Serial port could not be initialised!"**
+
+> Run `sudo adduser youbot dialout` and restart the youbot.
