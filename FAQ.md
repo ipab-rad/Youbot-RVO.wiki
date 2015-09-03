@@ -1,3 +1,25 @@
+* **Help!**
+
+> Calm down, don't worry, breathe, be happy
+
+* **I tried to run youbot_driver, but I am not allowed!**
+    
+     ->rosrun youbot_driver_ros_interface youbot_driver_ros_interface 
+
+     [ INFO] [1441306784.467092102]: Configuration file path: /opt/ros/hydro/share/youbot_driver/config
+
+     [ERROR] [1441306784.468745804]: No EtherCAT connection:
+
+     [FATAL] [1441306784.468998629]: No socket connection on eth1
+
+     Excecute as root
+
+> sudo setcap cap_net_raw+ep "path_to_your_program_executable>/<name_of_your_program_executable"
+
+> sudo ldconfig "path_to_your_program_executable"
+
+Where program executable is probably youbot_driver_ros_interface in your devel/lib of your catkin_ws
+
 * **Whenever I attempt to start an application that requires the YouBot's motors, I get an error message saying "EtherCAT Slave/Master already running.**
 
 > This means that a previous application did not terminate correctly, and thus is stopping you from starting any application that uses the EtherCAT channel.
