@@ -30,6 +30,10 @@ This is solved by running `top` or equivalent, and killing with -9 any applicati
 > This tends to happen when the EtherCat port assigned in the config file does not correspond to the one actually used on the Youbot. Just above the printed error, the Configuration file path is printed (e.g.  _/opt/ros/hydro/share/youbot_driver/config/youbot-ethercat.cfg), this file needs to be edited and the EthernetDevice number inverted (i.e. From 0 to 1 or from 1 to 0).
 In case this does not fix the issue, attempt to change the arm ethercat connections (Both on the base and the arm).
 
+* **The bumper kilt does not work! It says something like "Exception: Serial port could not be initialised!"
+
+> sudo adduser youbot dialout
+
 * **When I start up the JoyPad application from the YouBot, the YouBot starts moving weirdly and I cannot control with the GamePad.**
 
 > The JoyPad gamepad was set to XControl rather than DirectControl (Slider button at the back of the controller). Set it to D and kill/restart the application.
