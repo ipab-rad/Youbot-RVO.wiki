@@ -5,6 +5,7 @@
 **[[YouBot|YouBot]]**
 * [[Youbot Applications|Compiling-Youbot-applications-(Hydro)]]
 * [[Hokuyo Setup|Youbot-Hokuyo-Setup]]
+* [[Bumper Kilt|Bumper-Kilt]]
 
 - - -
 
