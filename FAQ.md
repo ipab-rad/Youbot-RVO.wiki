@@ -14,9 +14,9 @@
 
      Excecute as root
 
-> sudo setcap cap_net_raw+ep ~/Git/youbot_ws/devel/lib/youbot_driver_ros_interface/youbot_driver_ros_interface
+> sudo setcap cap_net_raw+ep ~/youbot_ws/devel/lib/youbot_driver_ros_interface/youbot_driver_ros_interface
 
-> sudo ldconfig ~/Git/youbot_ws/devel/lib/youbot_driver_ros_interface/youbot_driver_ros_interface
+> sudo ldconfig ~/youbot_ws/devel/lib/youbot_driver_ros_interface/youbot_driver_ros_interface
 
 Where program executable is probably youbot_driver_ros_interface in your devel/lib of your catkin_ws
 
