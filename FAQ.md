@@ -49,3 +49,11 @@ This should only have to be run once, but it may be necessary to run it before l
 * **The above solution didn't work. I _still_ cannot use the bumper kilt, same error!**
 
 > [[Your salvation|Bumper-Kilt]]
+
+* **I need the wireless drivers for the new amazing wireless cards**
+
+> [[Here you go|http://swkstudios.com/tutorials/ubuntu/ubuntu-14-04-installing-tp-link-ac1200-t4u]]
+
+* **For some reason the youBot's external monitor does not want to display the main youBot monitor**
+
+> xrandr --auto --output VGA1 --mode 1280x720 --primary --same-as LVDS1
