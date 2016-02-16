@@ -57,3 +57,7 @@ This should only have to be run once, but it may be necessary to run it before l
 * **For some reason the youBot's external monitor does not want to display the main youBot monitor**
 
 > xrandr --auto --output VGA1 --mode 1280x720 --primary --same-as LVDS1
+
+* **Where can I find the youBot new EtherCat Firmware drivers?**
+
+> [[Here you go|https://github.com/ipab-rad/docs/tree/master/youbot_common]]. You're welcome by the way.
